@@ -4,11 +4,7 @@ This repository contains the analysis for exploring the relationship between tra
 
 ## Files Included
 
-- `Primetrade_Analysis.ipynb`: The main Jupyter Notebook containing the full exploratory data analysis and strategy recommendations.
-- `analysis.py`: Python script version of the analysis.
-- `download_and_explore.py`: Script used to download the datasets from Google Drive.
-- `generate_notebook.py`: Script used to convert the analysis into the final Jupyter Notebook format.
-- `plots/`: Directory containing all visualizations generated during the analysis.
+- `Primetrade_Analysis.ipynb`: The main Jupyter Notebook containing the full exploratory data analysis, visualizations, and strategy recommendations.
 
 ## Key Insights
 
@@ -18,13 +14,7 @@ This repository contains the analysis for exploring the relationship between tra
 
 ## How to Run
 
-Install the necessary dependencies:
-```bash
-pip install pandas numpy matplotlib seaborn gdown
-```
-
-Run the data download script, then the analysis script, or open the Jupyter notebook directly:
-```bash
-python download_and_explore.py
-python analysis.py
-```
+1. Open `Primetrade_Analysis.ipynb` in Jupyter Notebook, JupyterLab, or VS Code.
+2. Ensure you have the required datasets (`historical_data.csv` and `fear_greed.csv`) in the same directory.
+3. Install dependencies (`pip install pandas numpy matplotlib seaborn`).
+4. Run all cells to execute the analysis and generate the insights.
